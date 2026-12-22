@@ -31,6 +31,7 @@ copy_button = true
 
 menu = [
     { name = "blog", url = "blog", trailing_slash = true },
+    { name = "data_stories", url = "data_stories", trailing_slash = true },
     { name = "tags", url = "tags", trailing_slash = true },
     { name = "projects", url = "projects", trailing_slash = true },
 ]
@@ -45,3 +46,11 @@ footer_menu = [
     {url = "sitemap.xml", name = "sitemap", trailing_slash = false},
 ]
 
+allowed_domains = [
+    { directive = "font-src", domains = ["'self'", "data:"] },
+    { directive = "img-src", domains = ["'self'", "https://*", "data:"] },
+    { directive = "media-src", domains = ["'self'", "https://cdn.jsdelivr.net/"] },
+    { directive = "script-src", domains = ["'self'"] },
+    { directive = "style-src", domains = ["'self'"] },
+    { directive = "frame-src", domains = ["'self'", "player.vimeo.com", "https://www.youtube-nocookie.com"] },
+]
