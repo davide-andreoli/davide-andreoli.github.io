@@ -23,10 +23,23 @@ jobs:
         with:
           submodules: recursive
 
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951
+        with:
+          enable-cache: true
+
+      - name: Generate charts
+        run: uv run --locked --no-dev python -m viz.shared.generate
+
       - name: Build Zola + upload Pages artifact
         uses: getzola/github-pages@066755243e69f508fd1a74739fbf1a65f656c790
         with:
-          zola_version: v0.22.1
+          zola_version: v0.23.6
 
   deploy:
     runs-on: ubuntu-latest

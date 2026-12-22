@@ -1,0 +1,9 @@
+{% component graph(src: string, height = "600", title = "Interactive graph") %}
+<iframe
+    src="{{ src }}"
+    width="100%"
+    height="{{ height }}"
+    title="{{ title }}"
+    frameborder="0">
+</iframe>
+{% endcomponent graph %}

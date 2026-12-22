@@ -1,1 +1,4 @@
+.venv/
+__pycache__/
 public/
+content/data_stories/*/data/
