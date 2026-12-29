@@ -39,7 +39,7 @@ While working on the project I've realised a few things that I wanted to share w
 
 Docker is an exceptional tool, but it presents its unique challenges. A substantial portion of my project time was invested in ensuring the various containers functioned smoothly, first individually and then collectively. The limited and occasionally unclear image documentation complicated matters, especially since it often pertained to unofficial images that had their own peculiarities. Furthermore, to enable consistent viewing, I had to configure persistence for the different containers and establish a method to import data as needed (for instance, with the Superset dashboard). Though I can't claim mastery of Docker, I undeniably expanded my knowledge significantly through this endeavor.
 
-### Operationalizing Systems
+### Operationalizing systems
 
 While the primary goal isn't to craft a fully production-ready pipeline, operationalizing and synchronizing the systems is imperative to establish a functional pipeline. This task proved intricate, involving ports, environment variables, Python versions, image compatibility, and more. Achieving a functional setup was a complex feat, often requiring fixing one thing while inadvertently breaking another. This process highlighted the immense effort that's often concealed behind cloud and serverless technologies. Although we may not always see it, these operations are fundamental, and confronting them firsthand was incredibly interesting.
 

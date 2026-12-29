@@ -19,7 +19,7 @@ Agents represent a structural evolution beyond traditional prompt-response LLM a
 
 A multi-agent system is a system that is composed of multiple agents that interact with each other to achieve a common goal. Each agent has its own capabilities, knowledge, and tools, and they can communicate and collaborate to solve complex tasks that might be beyond the capabilities of a single agent.
 
-## Agents as Tools
+## Agents as tools
 
 An agent can be equipped with any tool that can be useful to fulfill the user request. A tool can be anything, from a calculator function to a way to access the web, and of course it can also be another agent. In this pattern the process flows like this:
 
@@ -47,7 +47,7 @@ Some examples of applications that work well with this architecture are:
 
 I initially prototyped my resume builder application using this architecture, but I found that the user experience was not very good, since the supervisor agent had to do a lot of back and forth with the user to collect all the necessary information and to route it to the right agents, which made the conversation feel very unnatural and clunky.
 
-## Agent Handoffs
+## Agent handoffs
 
 In this paradigm there is no longer a strict supervisor–sub-agent hierarchy, but all agents are considered as first class citizens of a network. Each agent has access to its own tools and domain knowledge, and it is given the ability to perform a handoff: when an agent determines that a task is outside of its scope, it can transfer control, along with the relevant context, to a more appropriate agent.
 
@@ -81,7 +81,7 @@ Some examples of applications that work well with this architecture are:
 
 For my resume builder application, I opted for the agent handoffs architecture, since I wanted to experiment with a more natural conversational flow and with agents that can ask follow up questions directly to the user. However, since my framework of choice did not support this architecture out of the box, I had to implement a lot of the handoff logic by myself, which was a fun challenge.
 
-## Detailed Comparison
+## Detailed comparison
 
 Now that we have explored both paradigms, let's compare them across key dimensions.
 
